@@ -5,40 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SuperBOX Campaign: Impact on Threat Research | Malformed Labs</title>
   <meta name="description" content="How cheap Android streaming boxes became residential-proxy infrastructure, why that breaks IP reputation and attribution, and what researchers and defenders should do. TLP:CLEAR.">
-  <style>
-    :root { color-scheme: dark; --bg: #100d1b; --surface: #1b1528; --border: #403047; --text: #f5dfbd; --muted: #c0adbd;
-      --accent: #ff785a; --pink: #ff56a8; --cyan: #70e5df; }
-    * { box-sizing: border-box; }
-    body { margin: 0; color: var(--text); font: 17px/1.7 "Avenir Next", Avenir, "Segoe UI", sans-serif;
-      background: radial-gradient(ellipse at 82% 6%, rgb(255 86 168 / 12%), transparent 34rem),
-                  linear-gradient(180deg, #100d1b 0%, #151020 48%, #100d1b 100%); }
-    a { color: var(--cyan); }
-    a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
-    header { border-bottom: 1px solid rgb(245 223 189 / 12%); background: rgb(16 13 27 / 78%); }
-    .bar { max-width: 1120px; margin: 0 auto; padding: 20px 28px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-    .logo { color: var(--text); font-family: "Arial Narrow", "Avenir Next Condensed", sans-serif; font-weight: 800; letter-spacing: .12em;
-      text-decoration: none; text-transform: uppercase; }
-    .logo span { color: var(--pink); }
-    .back { color: var(--muted); font-size: .85rem; text-decoration: none; }
-    article { max-width: 760px; margin: 0 auto; padding: 56px 28px 80px; }
-    .tlp { display: inline-block; padding: 3px 9px; border-radius: 4px; background: var(--text); color: #100d1b; font-size: .72rem; font-weight: 800; letter-spacing: .08em; }
-    .meta { color: var(--muted); font-size: .9rem; margin: 10px 0 26px; }
-    h1 { font-family: "Arial Narrow", "Avenir Next Condensed", sans-serif; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -.02em;
-      text-transform: uppercase; margin: 16px 0 8px; text-shadow: 0 0 30px rgb(255 86 168 / 25%); }
-    h2 { font-family: "Arial Narrow", "Avenir Next Condensed", sans-serif; font-size: 1.7rem; text-transform: uppercase; letter-spacing: -.01em;
-      margin: 44px 0 10px; padding-top: 18px; border-top: 1px solid rgb(245 223 189 / 12%); }
-    p, li { color: var(--text); }
-    .lede { font-size: 1.12rem; color: var(--muted); }
-    strong { color: #fff3dc; }
-    .table { overflow-x: auto; border: 1px solid var(--border); border-radius: 4px; background: var(--surface); margin: 16px 0; }
-    table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .9rem; line-height: 1.5; }
-    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
-    th { color: var(--cyan); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
-    tr:last-child td { border-bottom: 0; }
-    td:first-child { white-space: nowrap; color: var(--muted); }
-    footer { border-top: 1px solid rgb(245 223 189 / 12%); padding: 26px 28px; color: var(--muted); font-size: .82rem; text-align: center; }
-    @media (max-width: 520px) { article { padding: 40px 20px 64px; } body { font-size: 16px; } }
-  </style>
+  <link rel="stylesheet" href="../terminal.css">
 </head>
 <body>
   <header><div class="bar"><a class="logo" href="../index.html">Malformed<span>Labs</span></a><a class="back" href="../index.html#publications">← Publications</a></div></header>
